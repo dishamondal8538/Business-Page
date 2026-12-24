@@ -1,0 +1,318 @@
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        html{
+            scroll-behavior:smooth;
+        }
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            color:#29291f;
+            background:#fffdf8;
+            line-height:1.6;
+        }
+        header{
+            background:#25251f;
+            padding: 20px 8%;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo{
+            color:white;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            letter-spacing: 2px;
+        }
+        .nav-links{
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .nav-button{
+            border: 1px solid #d87943;
+            padding: 10px 16px;
+        }
+        .hero{
+            min-height: 650px;
+            display: flex;
+            align-items: center;
+            padding: 80px 8%;
+            background: linear-gradient(90deg,rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=80")
+            center/cover;
+            color: white;
+
+        }
+        .hero-content{
+            max-width: 650px;
+        }
+        .tagline{
+            color: #d87943;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+        .hero h1{
+            font-size: clamp(40px, 6vw, 70px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+.hero h1 span{
+        color: #e69a69;
+}
+        .hero-content p{
+            margin-bottom: 25px;
+
+        }
+        .button{
+            display: inline-block;
+            background: #d87943;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            text-decoration: none;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        .button:hover{
+            background: #b95e31;
+        }
+        .section{
+            padding: 85px 8%;
+            text-align: center;
+        }
+        .section h2,
+        .about h2,
+        .contact h2{
+            font-size: 36px;
+            margin-bottom: 35px;
+        }
+        .menu-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 35px;
+            text-align: left;
+        }
+        .menu-card{
+            background: white;
+            padding-bottom: 20px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+        }
+        .menu-card img{
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+        .menu-card h3,
+        .menu-card p,
+        .menu-card strong{
+            display: block;
+            margin: 12px 20 px 0;
+        }
+        .menu-card strong{
+            color: #69734b;
+        }
+        .about{
+            background: #f5f1e8;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 55px;
+            align-items: center;
+            text-align: left;
+        }
+        .about-image img{
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+        }
+        .about-content h2{
+            line-height: 1.2;
+        }
+        .about-content > p:not(.tagline){
+            color: #777;
+            margin-bottom: 20px;
+        }
+        .feature{
+            padding: 15px 0;
+            border-bottom: 1px solid #ddd8ce;
+        }
+        .feature h3{
+            font-size: 17px;
+        }
+        .feature p{
+            font-size: 14px;
+            color: #777;
+        }
+        .review-grid{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+            margin-top: 35px;
+            text-align: left;
+        }
+        .review.card{
+            background: #f5f1e8;
+            padding: 30px;
+        }
+        .stars{
+            color: #d87943;
+            margin-bottom: 15px;
+            letter-spacing: 3px;
+        }
+        .review-card h4{
+            margin-top: 20px;
+        }
+        .contact{
+            background: #25251f;
+            color: white;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            text-align: left;
+        }
+        .contact-info p{
+            color: #d2d0c9;
+            margin-bottom: 18px;
+        }
+        .enquiry-form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .enquiry-form label{
+            font-size: 14px;
+            font-weight: bold;
+        }
+        .enquiry-form input,
+        .enquiry-form textarea{
+            width: 100%;
+            padding: 14px;
+            font: inherit;
+            border: 1px solid #ccc;
+            background: #fffdf8;
+            color: #29291f;
+            border-radius: 2px;
+            outline: none;
+        }
+        .enquiry-form input:focus,
+        .enquiry-form textarea:focus{
+            border-color: #d87943;
+        }
+        .enquiry-form input:invalid:not(:placeholder-shown),
+        .enquiry-form textarea:invalid:not(:placeholder-shown){
+            border-color: #e47765;
+        }
+        .enquiry-form textarea{
+            resize: vertical;
+            min-height: 120px;
+        }
+        .enquiry-form button{
+            margin-top: 12px;
+            align-self: lex-start;
+        }
+        .form-note{
+            color: #c8c5bd;
+            font-size: 12px;
+        }
+        footer{
+            text-align: center;
+            background: #171813;
+            color: white;
+            padding: 45px 20px 20px;
+        }
+        footer h2{
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+        .footer-links{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 25px 0;
+        }
+        .footer-links a{
+            color: white;
+            text-decoration: none;
+        }
+        .copyright{
+            border-top: 1px solid #45453e;
+            padding-top: 20px;
+            font-size: 12px;
+            color: #aaa;
+        }
+        /*TABLET*/
+        @media(max-width: 850px){
+            .menu-grid,
+            .review-grid{
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .about, .contact{
+                grid-template-columns: 1fr;
+            }
+            .about-image img{
+                height: 350px;
+            }
+            .nav-links{
+                gap: 15px;
+            }
+        }
+        /*MOBILE*/
+        @media(max-width: 600px){
+            header {
+                padding: 18px 5%;
+            }
+            .navbar{
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+            .nav-links{
+                width: 100%;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+            .nav-links a{
+                font-size: 12px;
+
+            }
+            .hero{
+                min-height: 570px;
+                padding: 70px 6%;
+            }
+            .hero h1{
+                font-size: 42px;
+            }
+            .section{
+                padding: 60px 6%;
+            }
+            .section h2,
+            .about h2,
+            .contact h2{
+                font-size: 29px;
+            }
+            .menu-grid,
+            .review-grid{
+                grid-template-columns: 1fr;
+            }
+            .about{
+                padding: 60px 6%;
+                gap: 30px;
+            }
+            .about-image img{
+                height: 280px;
+            }
+            .contact{
+                padding: 60px 6%;
+                gap: 30px;
+            }
+            .footer-links{
+                flex-wrap: wrap;
+            }
+        }
